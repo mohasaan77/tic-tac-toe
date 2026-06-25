@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="icon" type="image/svg" href="./favicon.svg">
+    <title>Tic Tac Toe</title>
+</head>
+
+<body>
+    <button id="theme-toggle">🌙</button>
+    <h1>Tic Tac Toe</h1>
+
+    <div id="start-screen">
+        <div class="input-group">
+            <label for="player-one-input">Player One</label>
+            <input id="player-one-input" type="text" placeholder="Enter Player One Name">
+        </div>
+
+        <div class="input-group">
+            <label for="player-two-input">Player Two</label>
+            <input id="player-two-input" type="text" placeholder="Enter Player Two Name">
+        </div>
+
+        <button id="start-btn" class="btn">Start Game</button>
+    </div>
+
+    <div id="game-screen" style="display: none;">
+        <div id="player-name-container">
+            <div id="player-one-box" class="player-name">Player 1</div>
+            <div id="player-two-box" class="player-name">Player 2</div>
+        </div>
+
+        <div id="board"></div>
+        <button id="reset-btn" class="btn">🗘 New Game</button>
+        <div id="message"></div>
+    </div>
+    
+    <script src="./script.js" defer></script>
+</body>
+</html>
