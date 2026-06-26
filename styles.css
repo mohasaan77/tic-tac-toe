@@ -56,7 +56,8 @@ body {
 
 h1 {
     font-size: 50px;
-    margin: 30px auto;
+    margin: 15px auto;
+    margin-top: 30px;
     user-select: none;
 }
 
